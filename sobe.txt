@@ -1,0 +1,5 @@
+SLOBODNA|Jednokrevetna(1)|0|BALKON,KLIMA_UREDJAJ
+SLOBODNA|Dvokrevetna(1+1)|1|BALKON,TV
+SLOBODNA|Dvokrevetna(2)|2|PUSACKA_SOBA
+SLOBODNA|Trokrevetna(2+1)|3|NEPUSACKA_SOBA
+SLOBODNA|Dvokrevetna(2)|4|nemaOsobina

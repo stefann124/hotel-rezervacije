@@ -1,0 +1,2 @@
+2024-01-01|2024-12-13|Jednokrevetna(1):4400|Dvokrevetna(2):5800|Dvokrevetna(1+1):5800|Trokrevetna(3):7000|Trokrevetna(2+1):6700|Trokrevetna(1+1+1):6500|DORUCAK:344|RUCAK:350|VECERA:300|BAZEN:600|SPA_CENTAR:700
+2024-07-03|2025-07-03|Jednokrevetna(1):4400|Dvokrevetna(2):5800|Dvokrevetna(1+1):5800|Trokrevetna(3):7000|Trokrevetna(2+1):6700|Trokrevetna(1+1+1):6500|DORUCAK:250|RUCAK:350|VECERA:300|BAZEN:600|SPA_CENTAR:700

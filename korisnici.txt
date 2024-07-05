@@ -1,0 +1,8 @@
+Pera|Peric|MUSKO|1994-01-01|+381|test@email|Perica|perica123|ADMINISTRATOR|Faks|15|880000
+Pera|Peric|MUSKO|1994-01-01|+381|test@email|a|a|ADMINISTRATOR|Faks|15|880000
+Mika|Mikic|MUSKO|1993-06-03|+381|test@email|Mika|abc1234|RECEPCIONER|Faks|10|780000
+Jana|Janic|MUSKO|1991-12-05|+381|test@email|Jana Janic|abc1|SOBARICA|Faks|15|880000
+Janka|Jankovic|MUSKO|1991-12-05|+381|test@email|Jankovic|abc1|SOBARICA|Faks|15|880000
+Jelena|Sremcevic|MUSKO|1993-12-05|+381|test@email|Jelena123|abc1|SOBARICA|Faks|15|880000
+Milica|Milic|ZENSKO|2012-01-02|+381|test@email|Milica Milic|abc123|GOST
+Ana|Anic|ZENSKO|2012-01-02|+381|test@email|Ana Anic|abc123|GOST

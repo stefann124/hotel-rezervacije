@@ -1,0 +1,43 @@
+package entiteti;
+
+import java.time.LocalDate;
+
+import enumi.Pol;
+import enumi.VrstaKorisnika;
+
+public class Recepcioner extends Radnik {
+	
+	public Recepcioner(String ime, String prezime, Pol pol, LocalDate datumRodjenja, String telefon, String adresa,
+			String korisnickoIme, String lozinka, String strucnaSprema, int staz, int plata) {
+		super(ime,  prezime,  pol,  datumRodjenja,  telefon,  adresa,
+				korisnickoIme,  lozinka,  strucnaSprema,  staz,  plata);
+		vrstaUpdater();
+	}
+	
+	
+
+	
+	
+	
+	public Recepcioner() {
+		super();
+		vrstaUpdater();
+		
+	}
+	
+	public Recepcioner(String kIme) {
+		super(kIme);
+		vrstaUpdater();
+		
+	}
+	
+	public Recepcioner(String strucnaSprema, int staz, int plata) {
+		super(strucnaSprema,staz,plata);
+		vrstaUpdater();
+	}
+	
+	private void vrstaUpdater() {
+		this.vrsta = VrstaKorisnika.RECEPCIONER;	
+	}
+
+}

@@ -1,0 +1,16 @@
+# Java / Eclipse build
+bin/
+out/
+target/
+*.class
+.metadata/
+.recommenders/
+hs_err_pid*
+*.log
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
